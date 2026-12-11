@@ -20,7 +20,7 @@ Sou formado em Ciência da Computação e possuo aproximadamente 2 anos de exper
 Atuei no desenvolvimento de um agente baseado em Inteligência Artificial para automatizar parte do processo de qualificação comercial. A solução integrava LLMs a fontes de dados internas da empresa, analisando editais de licitações públicas (RFPs) e comparando seus requisitos com as capacidades e qualificações existentes na organização.
 
 
-## 🧠 Pós-Graduação em Engenharia de IA Aplicada — UNIPDS
+## Pós-Graduação em Engenharia de IA Aplicada — UNIPDS
 
 Atualmente, estou cursando uma pós-graduação em Engenharia de IA Aplicada, com foco no desenvolvimento, arquitetura e integração de sistemas baseados em Inteligência Artificial.
 
